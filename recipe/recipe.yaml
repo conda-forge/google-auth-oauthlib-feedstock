@@ -2,8 +2,8 @@ schema_version: 1
 
 context:
   name: google-auth-oauthlib
-  version: "1.5.0"
-  sha256: b351107c7dd9017f426cbb0272ea1bc04f469020fd18f4443c7d40362e0b1510
+  version: "1.6.0"
+  sha256: 654fa95d015fd3968167fcb10251759b2becf07afde10f4c5fd33f09661e66b3
 
 package:
   name: ${{ name|lower }}
